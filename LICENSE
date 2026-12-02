@@ -1,0 +1,17 @@
+Ordinexa ERP
+
+Copyright (c) 2026 Ordinexa. All Rights Reserved.
+
+This source code is published for viewing and demonstration of the live
+application at https://ordinexa.github.io/. No license is granted to copy,
+modify, redistribute, or reuse this code, in whole or in part, without prior
+written permission from the copyright holder.
+
+SAMPLE DATA NOTICE
+All companies, people, partners, items, transactions and balances shipped as
+seed data in this application are entirely fictional sample data created for
+demonstration. Any resemblance to real companies or persons is coincidental.
+
+THIRD-PARTY COMPONENTS
+This project uses no third-party runtime dependencies beyond the web platform
+itself. All charts, tables and UI are hand-written.
