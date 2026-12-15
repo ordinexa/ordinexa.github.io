@@ -46,8 +46,8 @@ select { font-size: 16px; }
 /* Ordinexa: header controls force the page wider than the phone (doc 469px at a 390px viewport).
    Append to the end of the main stylesheet. */
 @media (max-width: 640px) {
-    header.top { flex-wrap: wrap; row-gap: 8px; }
-    header.top .acts { flex-wrap: wrap; gap: 8px; width: 100%; min-width: 0; }
-    header.top .acts select { flex: 1 1 45%; min-width: 0; max-width: 100%; }
-    header.top #ptitle { min-width: 0; overflow-wrap: anywhere; }
+  header.top { flex-wrap: wrap; row-gap: 8px; }
+  header.top .acts { flex-wrap: wrap; gap: 8px; width: 100%; min-width: 0; }
+  header.top .acts select { flex: 1 1 45%; min-width: 0; max-width: 100%; }
+  header.top #ptitle { min-width: 0; overflow-wrap: anywhere; }
 }
